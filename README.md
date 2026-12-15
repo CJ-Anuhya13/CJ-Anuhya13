@@ -39,7 +39,7 @@ E. Tangermann, A. Jagadeesha, M. Klein — ICAS 2026.
 
 ## Education
 
-- M.Sc. Aerospace Engineering — Technical University of Munich
+- M.Sc. Aerospace — Technical University of Munich
 - B.E. Mechanical Engineering — Visvesvaraya Technological University
 
 ## Technical Interests & Tools
