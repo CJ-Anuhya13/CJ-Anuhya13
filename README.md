@@ -1,51 +1,56 @@
 
 # Anuhya Chikkamenahalli Jagadeesha
 
-**Aerospace Engineer | Computational Fluid Dynamics | Aerodynamics**
+**Aerospace Engineering | Computational Fluid Dynamics | Aerodynamics**
 
-I am interested in understanding the physics governing complex fluid flows through numerical simulation and computational methods.
+I am interested in understanding how complex flow phenomena develop, interact and influence aerodynamic performance. My primary focus is computational fluid mechanics, particularly problems involving flow separation, boundary-layer transition and unsteady aerodynamics.
 
-My work spans boundary-layer transition, laminar separation, unsteady aerodynamics and thermoacoustic instabilities. I am particularly interested in the interaction between external disturbances, flow instabilities and the development of coherent structures.
+I enjoy working at the intersection of physical understanding and numerical modelling — not just obtaining simulation results, but understanding the mechanisms behind them, questioning the assumptions involved and assessing how reliably the numerical methods represent the underlying physics.
 
-I use this space to document selected research projects, numerical investigations, computational methods and technical explorations.
+This repository is a collection of my explorations in computational aerodynamics and fluid mechanics. It brings together research projects, numerical investigations, solver development and selected visualisations, with an emphasis on documenting the reasoning and methodology behind the results.
 
 ---
 
-## Research Interests
+## Areas of Exploration
 
-- Boundary-layer transition and separation
-- Laminar separation bubbles
-- Turbulence modelling and Large Eddy Simulation
-- Flow instabilities and coherent structures
-- Unsteady aerodynamics
-- Reduced-order modelling and numerical stability
+- **Transitional and Separated Flows** — Boundary-layer transition, laminar separation bubbles and the influence of external disturbances.
+- **Unsteady Aerodynamics** — Vortex dynamics, flapping-wing flows and time-dependent aerodynamic behaviour.
+- **Turbulence and Numerical Modelling** — Large Eddy Simulation, turbulence modelling and computational approaches to resolving complex flow structures.
+- **Flow Instabilities** — Hydrodynamic and thermoacoustic instabilities, stability analysis and reduced-order modelling.
+- **Computational Methods** — Solver development, mesh strategies, numerical stability and validation.
 
-## Selected Research
+---
 
-| Project | Focus | Tools |
-|---|---|---|
-| Master's Thesis | Laminar separation and boundary-layer transition | OpenFOAM, LES |
-| Semester Thesis | Intrinsic thermoacoustic instability | CFD, taX, MATLAB |
-| Flapping-Wing Aerodynamics | Vortex dynamics and solver development | OpenFOAM, C++ |
-| Dam-Break Simulation | Shallow-water equations and numerical stability | MATLAB |
+## Research & Technical Work
 
-*Detailed project documentation and visualisations are being organised.*
+A selection of problems I have explored through computational and numerical methods:
+
+- **Laminar Separation and Boundary-Layer Transition** — Investigating the sensitivity of separated airfoil flows to environmental disturbances.
+- **Intrinsic Thermoacoustic Instability** — Studying instability mechanisms in laminar premixed flames using CFD and reduced-order modelling.
+- **Flapping-Wing Aerodynamics** — Exploring vortex development and particle transport in unsteady flows.
+- **Dam-Break Simulation** — Examining shallow-water flow evolution and the influence of numerical discretisation and stability.
+
+Individual repositories contain the relevant methodology, results and visualisations.
+
+---
+
+## Working Philosophy
+
+I approach computational problems by combining physical intuition with numerical evidence. I value understanding the limitations of a model as much as its predictions, and consider validation, reproducibility and clear technical documentation essential parts of engineering work.
+
+---
+
+## Technical Environment
+
+OpenFOAM · ANSYS Fluent · STAR-CCM+ · Python · MATLAB · C++ · ParaView · Linux · Git
+
+---
 
 ## Publication
 
-**Laminar Separation on an Airfoil with Perturbation of Outer and Inner Boundary Conditions**
-
+*Laminar Separation on an Airfoil with Perturbation of Outer and Inner Boundary Conditions*  
 E. Tangermann, A. Jagadeesha, M. Klein — ICAS 2026.
 
-## Education
-
-- M.Sc. Aerospace — Technical University of Munich
-- B.E. Mechanical Engineering — Visvesvaraya Technological University
-
-## Technical Interests & Tools
-
-OpenFOAM · Python · MATLAB · C++ · ParaView · LES · RANS · Numerical Methods · Stability Analysis
-
-## Connect
+---
 
 [LinkedIn](https://www.linkedin.com/in/anuhya-jagadeesha) · [Email](mailto:anuhyacj@outlook.com)
